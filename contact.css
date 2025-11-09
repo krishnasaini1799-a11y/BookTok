@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto Mono', sans-serif;
+}
+
+
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #0d0d0d;
+  font-size: 15px;
+  color: #fff;
+  position: relative; /* for ::before background */
+  min-height: 100vh; /* ensures body always fills viewport */
+}
+
+body::before {
+  content: "";
+  position: fixed; /* changed from absolute to fixed so it always fills viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("imgs/bgimg.jpg") center/cover no-repeat;
+  filter: brightness(0.3);
+  z-index: -1;
+}
+
+
+.container {
+  width: 70%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+h1 {
+  color: #55ffe5;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+   font-family: 'Roboto Mono', sans-serif;
+}
+
+
+.container p {
+  color: #ccc;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.contact-box {
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(85, 255, 229, 0.2);
+}
+
+.contact-left {
+  flex-basis: 60%;
+  padding: 40px 60px;
+  background: rgba(20, 20, 20, 0.9);
+  color: #fff;
+}
+
+.contact-right {
+  flex-basis: 40%;
+  padding: 40px;
+  background: #1b263b;
+  color: #0d0d0d;
+}
+
+h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #fff;
+   font-family: 'Roboto Mono', sans-serif;
+
+}
+
+.input-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.input-row .input-group {
+  flex-basis: 45%;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #55ffe5;
+  outline: none;
+  color: #fff;
+  padding: 6px 0;
+   font-family: 'Roboto Mono', sans-serif;
+
+}
+
+textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #55ffe5;
+  outline: none;
+  padding: 10px;
+  color: #fff;
+  resize: none;
+  border-radius: 8px;
+  margin-top: 10px;
+   font-family: 'Roboto Mono', sans-serif;
+
+}
+
+button {
+  background: #1c00b5;
+  width: 120px;
+  border: none;
+  outline: none;
+  color: #fff;
+  height: 40px;
+  border-radius: 30px;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0px 5px 15px 0px rgba(28, 0, 181, 0.3);
+  transition: 0.3s ease;
+   font-family: 'Roboto Mono', sans-serif;
+
+}
+
+button:hover {
+  background: #55ffe5;
+  color: #0d0d0d;
+  box-shadow: 0px 5px 25px 0px rgba(85, 255, 229, 0.4);
+}
+
+.contact-left h3 {
+  color: #1c00b5;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.contact-right h3 {
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+#send{
+    color: aliceblue;
+     font-family: 'Roboto Mono', sans-serif;
+
+}

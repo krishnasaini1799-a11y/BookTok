@@ -1,0 +1,151 @@
+[
+  {
+    "title": "The Alchemist",
+    "summary": "The Alchemist follows a young shepherd named Santiago who lives a peaceful life in Spain — but he keeps having a recurring dream that hints he's meant for something far beyond watching over sheep. Instead of ignoring it, he decides to trust his intuition and set out on a journey in search of a mysterious treasure. As he travels across deserts and unfamiliar lands, Santiago encounters wise and intriguing people who help him understand deeper truths about life, purpose, and listening to one’s heart. His journey becomes less about the physical treasure and more about discovering his own path, faith, and the idea that when you truly pursue your dreams, the universe quietly works in your favor. It's a calm, reflective adventure that gently pushes you to believe in your potential, trust the process, and stay committed to your personal legend — the life you're meant to live.",
+    
+    "cover": "imgs/thealc.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6xZZEgC9Ubl"
+  },
+  {
+    "title": "Atomic Habits",
+    "summary": "Atomic Habits explains how small, consistent habits compound into major life changes by focusing on tiny improvements, building strong systems instead of chasing goals, reshaping identity through actions, and designing environments that make good habits automatic and bad habits harder, ultimately showing that big success is just the result of countless tiny choices done consistently.”",
+    "cover": "imgs/atomic.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX3Ogo9pFvBkY"
+  },
+  {
+    "title": "1984",
+    "summary": "1984 is a haunting dystopian story set in a future where an all-powerful regime controls every part of life — not just actions but thoughts, memories, language, and even reality itself — following a man trapped in a world of constant surveillance, propaganda, fear, and psychological manipulation as he quietly searches for truth, love, and a sense of self in a society that punishes independent thought, destroys personal identity, rewrites history to suit its power, and conditions people to accept lies as truth, ultimately serving as a chilling reminder of how dangerous blind obedience, loss of privacy, restricted language, and unchecked authority can be when a government decides what is real, what is allowed, and who you are allowed to be",
+    "cover": "imgs/1984.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+  {
+    "title": "Lord Of the Rings",
+    "summary": "In a richly imagined world filled with diverse lands, cultures, and creatures, an epic journey unfolds as a group of individuals from different races and backgrounds unite to face challenges far greater than themselves, traveling across vast landscapes and encountering dangers, mysteries, and moments of wonder, while forging friendships, demonstrating courage, and discovering inner strengths, all in the pursuit of a quest that tests their loyalty, wisdom, and resilience, blending adventure, magic, and timeless themes of hope, sacrifice, and the struggle between light and darkness, offering readers a sweeping narrative that celebrates the power of unity, determination, and the enduring spirit of individuals in the face of adversity, without revealing specific plot twists or outcomes, creating a deeply immersive and inspiring story that has captivated generations, highlighting the importance of bravery, friendship, and perseverance, and inviting readers to explore a fantastical universe where even the smallest characters can make a monumental difference, ultimately showing that courage, teamwork, and moral integrity are central to overcoming great challenges and shaping the fate of the world.",
+    "cover": "imgs/lords.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+  {
+    "title": "No Longer Human",
+    "summary": "This introspective novel explores the struggles of an individual grappling with alienation, identity, and the sense of not belonging in society, as the protagonist navigates life trying to reconcile personal feelings with societal expectations, confronting inner conflicts, emotional isolation, and the challenges of human relationships, while offering a profound and thought-provoking look at vulnerability, existential questions, and the human condition, all conveyed with a deep, reflective tone that captures the complexities of emotions and the desire for understanding and connection, without revealing specific plot events or endings, allowing readers to engage with the psychological and emotional journey in a way that resonates universally, highlighting themes of self-awareness, societal pressure, and the search for meaning, ultimately presenting a poignant and contemplative story that examines the struggles of maintaining authenticity and humanity in a world that often feels alienating and indifferent.",
+    "cover": "imgs/human.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+  {
+    "title": "Art Of War",
+    "summary": "This timeless treatise on strategy and leadership offers insights into planning, decision-making, and understanding both challenges and opportunities in competitive situations, presenting principles that emphasize preparation, adaptability, and awareness of one’s environment and opponents, while highlighting the importance of discipline, foresight, and strategic thinking, applicable not only to warfare but to personal, professional, and organizational contexts, guiding readers on how to approach conflicts with careful analysis, efficient resource management, and calculated action, all conveyed through concise yet profound lessons that encourage reflection on tactics, human behavior, and the dynamics of competition, without revealing specific historical battles or outcomes, ultimately providing a thoughtful and practical framework for achieving goals, overcoming obstacles, and exercising leadership and judgment effectively in any challenging scenario, demonstrating that understanding, planning, and adaptability are as essential as courage and strength in navigating complex situations.",
+    "cover": "imgs/artofwar.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+  {
+    "title": "Metamorphosis",
+    "summary": "This surreal and introspective novella explores the profound effects of sudden and inexplicable change on an individual and their relationships, delving into themes of isolation, identity, and the human experience, as the protagonist navigates a world that feels alien and challenging, confronting societal expectations, personal struggles, and emotional disconnection, all conveyed with Kafka's signature blend of dark humor, psychological depth, and existential reflection, without revealing specific plot twists or outcomes, allowing readers to engage with the story as a meditation on alienation, resilience, and the complexities of human relationships, ultimately presenting a thought-provoking narrative that examines how change, perception, and society impact the individual while inviting reflection on empathy, understanding, and the nature of human existence.",
+    "cover": "imgs/franzkal.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+  {
+    "title": "Crime And Punishment",
+    "summary": "This psychological novel explores the inner life of an individual facing moral dilemmas, guilt, and the consequences of choices in a society marked by poverty, social pressure, and human complexity, following a protagonist who wrestles with ethical questions, personal responsibility, and the search for meaning, while navigating relationships, societal expectations, and the challenges of conscience, all conveyed with Dostoevsky's profound insight into human nature, without revealing specific plot events or outcomes, allowing readers to engage with themes of morality, redemption, and the tension between justice and personal belief, ultimately presenting a thought-provoking narrative that examines the struggles of conscience, the impact of decisions on oneself and others, and the enduring questions of right and wrong, offering a deeply reflective and immersive exploration of human psychology, social dynamics, and the pursuit of understanding and self-awareness.",
+    "cover": "imgs/crimea.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+    ,
+  {
+    "title": "Ready Player One",
+    "summary": " Set in a near-future dystopian world where the real life is harsh and bleak, people escape into a vast and immersive virtual reality universe called the OASIS, which offers endless possibilities for adventure, exploration, and creativity, the story follows a young protagonist who, like millions of others, is drawn to the challenges and competitions within this digital world, where pop culture, nostalgia, and puzzles play a central role in every quest, and where friendship, rivalry, and teamwork become crucial to navigating the high-stakes environment, all while learning lessons about perseverance, problem-solving, and self-discovery in both virtual and real worlds, ultimately showing how imagination, clever thinking, and dedication can help individuals make their mark in a complex and competitive society, blending excitement, humor, and thought-provoking ideas without giving away the twists, making it a thrilling journey that celebrates gaming culture, creativity, and the human desire to find meaning and success even when the real world feels limited or oppressive, and leaving readers inspired by the idea that determination and cleverness can open doors to new possibilities and unexpected opportunities in life and adventure.",
+    "cover": "imgs/readyplayer.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+    ,
+  {
+    "title": "Angel And Demons",
+    "summary": "In a fast-paced thriller, a symbologist becomes entangled in a high-stakes investigation involving secret societies, ancient symbols, and a race against time, navigating a world of intrigue, puzzles, and hidden meanings while uncovering connections between history, science, and human ambition, all conveyed without revealing specific plot twists or outcomes, allowing readers to experience suspense, mystery, and intellectual challenge, ultimately offering a gripping and thought-provoking story that combines historical context, problem-solving, and thrilling adventure while exploring themes of knowledge, power, and the pursuit of truth.",
+    "cover": "imgs/ange.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+    ,
+  {
+    "title": "Fahrenheit 451",
+    "summary": "Set in a dystopian future where books are banned and independent thought is suppressed, the story follows individuals navigating a society obsessed with entertainment, conformity, and censorship, exploring themes of knowledge, freedom, and the human need for critical thinking and self-expression, while examining the consequences of ignorance, mass media, and authoritarian control, all conveyed without revealing specific plot twists or endings, allowing readers to reflect on the value of literature, the power of ideas, and the importance of questioning societal norms, ultimately presenting a thought-provoking narrative that highlights the tension between individual awareness and societal pressures, and inspiring reflection on the role of knowledge, creativity, and personal responsibility in shaping both personal and collective destinies.",
+    "cover": "imgs/451.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+  ,
+    {
+    "title": "Meditations",
+    "summary": "This reflective and philosophical work offers timeless insights into personal ethics, self-discipline, and resilience, presenting the thoughts of a Roman emperor on how to navigate life with wisdom, clarity, and virtue, emphasizing the importance of self-awareness, rational thinking, and maintaining perspective in the face of challenges, while exploring themes of inner strength, moral responsibility, and the transient nature of external circumstances, all conveyed in a way that encourages reflection and personal growth without revealing specific historical events, allowing readers to engage with universal lessons on character, mindfulness, and the cultivation of a balanced and purposeful life, ultimately providing guidance on how to approach difficulties, relationships, and personal development with integrity, calm, and thoughtful consideration.",
+    "cover": "imgs/medit.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+  ,
+    {
+    "title": "Animal Farm",
+    "summary": "This allegorical novella explores themes of power, leadership, and social dynamics through the story of a group of animals striving to create a fair and equal society, highlighting the challenges, conflicts, and compromises that arise when ideals meet reality, while examining human nature, authority, and the influence of ideology on communities, all conveyed in a way that captures Orwell's sharp observation and satirical style without revealing specific plot events or outcomes, allowing readers to reflect on governance, morality, and the complexities of collective decision-making, ultimately presenting a thought-provoking narrative about ambition, corruption, and the balance between ideals and practical realities, offering insights into how societal structures and leadership choices shape the lives and relationships of those within a community.",
+    "cover": "imgs/animal.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+    ,
+    {
+    "title": "DUNE",
+    "summary": "Dune by Frank Herbert is a sci-fi epic set in a distant future where noble houses fight for control of Arrakis, a desert planet and the only source of the spice melange. It follows Paul Atreides, heir to House Atreides, who is betrayed and forced into exile after his family’s downfall. Among the desert-dwelling Fremen, Paul discovers his destiny as a prophesied leader who could change the fate of the universe. Blending politics, religion, ecology, and destiny, Dune is a story of power, survival, and the human struggle to control both nature and fate.",
+    "cover": "imgs/dunebook.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+     ,
+    {
+    "title": "The Hitchhikers Guide To The Galaxy",
+    "summary": "The Hitchhikers Guide to the Galaxy by Douglas Adams is a comedic sci-fi adventure that begins when Earth is unexpectedly destroyed to make way for a hyperspace bypass. Arthur Dent, an ordinary human, is rescued at the last second by his friend Ford Prefect, an alien researcher for a travel guidebook called The Hitchhiker’s Guide to the Galaxy. Together they embark on a chaotic journey through space aboard a stolen spaceship, meeting eccentric characters like Zaphod Beeblebrox, Trillian, and Marvin the paranoid android. As they travel from planet to planet, Arthur learns about the absurdity of the universe, the mysteries of existence, and the ultimate question of life, the universe, and everything — whose answer, bafflingly, is forty-two. Mixing sharp wit with philosophical humor, the book is a brilliant satire on technology, bureaucracy, and the human search for meaning, reminding readers not to panic and always know where their towel is.",
+    "cover": "imgs/guidetogalaxy.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+   ,
+    {
+    "title": "The Climber ",
+    "summary": "The Climber follows Mori Buntarou, a quiet loner who discovers a raw, almost spiritual obsession with mountain climbing; as he pushes himself up deadly peaks and beyond normal human limits, he battles isolation, trauma, and the brutal indifference of nature, turning each ascent into a struggle not just for survival, but for identity, purpose, and peace in a world where the only real companion is the mountain itself.",
+    "cover": "imgs/climber.png",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+    ,
+    {
+    "title": " Berserk ",
+    "summary": "Berserk follows the story of Guts, a lone mercenary with a massive sword and a past scarred by violence, betrayal, and tragedy. Set in a dark medieval world plagued by war and demonic forces, the series explores his relentless struggle for survival and his quest for purpose. Along his journey, Guts encounters Griffith, an ambitious leader whose charisma and dream of ruling his own kingdom pull Guts into the Band of the Hawk — a group of mercenaries destined for greatness and ruin. What begins as a tale of camaraderie slowly unravels into a haunting exploration of fate, ambition, and the human will to fight against impossible odds. With breathtaking art and profound themes of sacrifice, revenge, and the meaning of strength, Berserk stands as one of the most powerful and emotionally charged stories ever told in manga, blending brutal action with moments of quiet humanity and unshakable resolve.",
+    "cover": "imgs/berserkguts.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+      ,
+    {
+    "title": " Misery ",
+    "summary": "Misery is a psychological thriller about Paul Sheldon, a successful novelist who becomes trapped in a terrifying situation after a car accident in a remote area. He is rescued by Annie Wilkes, his self-proclaimed “number one fan,” who takes him to her isolated home to recover. Grateful at first, Paul soon realizes that Annie’s obsession with his work runs disturbingly deep — especially with his beloved character, Misery Chastain. When she discovers that Paul has killed off Misery in his latest novel, her admiration turns into rage. What follows is a chilling battle of control and survival as Paul faces the full force of Annie’s madness. Set almost entirely within the claustrophobic walls of her home, Misery is an intense exploration of obsession, creativity, and the terrifying lengths of devotion.",
+    "cover": "imgs/misery.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+        ,
+    {
+    "title": " The Shining ",
+    "summary": "The Shining follows Jack Torrance, a struggling writer and recovering alcoholic who takes a winter job as the caretaker of the isolated Overlook Hotel. He moves in with his wife Wendy and young son Danny, who possesses a mysterious psychic ability known as “the shining,” allowing him to see the hotel’s dark secrets. As heavy snow traps the family inside, the hotel’s sinister presence begins to influence Jack’s mind, driving him toward madness and violence. Meanwhile, Danny’s visions grow more disturbing as he uncovers the horrors hidden within the hotel’s walls. Blending psychological tension with supernatural dread, The Shining is a haunting story of isolation, addiction, and the unraveling of a fragile mind under the weight of unseen evil.",
+    "cover": "imgs/shining.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+         ,
+    {
+    "title": " The Stranger ",
+    "summary": "The Stranger by Albert Camus follows Meursault, a detached and emotionally indifferent man living in French-Algeria, whose simple life takes a dark turn after he commits a shocking act of violence. Told in a calm, almost emotionless tone, the story explores how society judges him — not only for his crime but for his lack of conventional feelings, especially toward his mother’s death. As Meursault faces trial, his indifference becomes the focus, raising questions about morality, meaning, and what it truly means to be human. Through his perspective, The Stranger delves into existentialism and the absurd — portraying life as inherently meaningless yet demanding that we find our own sense of truth and freedom within it.",
+    "cover": "imgs/stranger.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+]
+

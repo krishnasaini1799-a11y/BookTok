@@ -1,0 +1,340 @@
+/* main css stiles sheet */
+body{
+    background-color: #1c1c1c;
+    background-repeat: repeat;
+  background-size: auto;
+}
+/* main css stiles sheet */
+/* animation fade in start */
+body {
+    background-color: #1c1c1c;
+    /* You already had this: */
+    animation: fadeIn 2s ease-in-out forwards; 
+    
+    /* 1. START with 0 opacity so the content is hidden initially */
+    opacity: 0; 
+    
+    /* 2. Add 'forwards' to ensure the final state (opacity: 1) is maintained */
+    animation-fill-mode: forwards; 
+
+    background-repeat: repeat;
+    background-size: auto;
+}
+
+/* Define the Animation Keyframes */
+@keyframes fadeIn {
+    /* 3. The animation starts at 0% duration (time 0) */
+    from {
+        opacity: 0;
+    }
+    /* 4. The animation ends at 100% duration (after 2 seconds) */
+    to {
+        opacity: 1;
+    }
+}
+
+/* animation fade in end */
+/* NavBar */
+#mainnavbar {
+    font-size: 1.5rem;
+    font-weight: lighter;
+    background-color: transparent !important; 
+    /* Set the transition for the smooth fade effect */
+    transition: background-color 0.45s ease-in-out;
+}
+
+#mainnavbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important; 
+    /* Optional: Add a subtle box-shadow for depth on scroll */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+#mainnavbar .navbar-brand {
+    font-size: 2rem;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: red;
+    text-align: center;
+
+}
+
+#mainnavbar .nav-link {
+    color: white;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    padding-left: 30px;
+    font-size:medium ;
+    font-size: 1.2rem;
+    padding-top: 10px;
+
+
+}
+
+#mainnavbar .nav-link:hover {
+    color: tan;
+}
+#mainnavbar .navbar-brand{
+    font-weight: 400;
+}
+
+/* End Nav */
+
+  /* background layer only */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+   background: url("imgs/bgimg.jpg") center/cover no-repeat;
+   /* background: url("imgs/bgimg.jpg") center/auto repeat; */
+   background-attachment: fixed;
+    filter: brightness(0.25) ; /* dull effect */
+    z-index: -1; /* stays behind content */
+  }
+/* .content{
+    padding-top: 10px;
+} */
+
+
+
+h1{
+    font-size: 40px;
+    font-family:'Roboto Mono' , sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    
+}
+h2{
+    font-size: x-large;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    font-weight: 200;
+    font-size:medium ;
+
+}
+/* .author-button {
+    border: 1px solid seagreen;
+    background-color: transparent;
+    display: inline-block;
+    text-decoration: none;
+    transition: backgroud-color 200ms ease-in-out;
+    color: whitesmoke;
+}
+
+.author-button:hover, .author-button:focus {
+    background-color: lightblue;
+}
+
+.author-button.is-featured {
+    background-color: #48aaff;
+    color: white;
+}
+
+.author-button.is-featured:hover, .author-button.is-featured:focus {
+    background-color: #269aff;
+    color: white;
+} */
+ .spin-button {
+    /* Base Styles */
+    padding: 12px 30px;
+    font-size: 1.1em;
+    font-family: 'Roboto Mono' , sans-serif;
+    border: 1px solid  white; /* Initial border color */
+    background-color: transparent;
+    color: whitesmoke;
+    cursor: pointer;
+    /* Key: Add a smooth transition to border and color */
+    transition: all 0.5s ease; 
+}
+
+.spin-button:hover {
+    color: white;
+    background-color: lightslategray; /* Fill the button with color on hover */
+    /* Key: Use transform to rotate the button slightly */
+    transform: rotate(3deg);
+    /* Change the border style and color to give it a 'spin' feel */
+    border-color: whitesmoke; 
+    border-radius: 50% 10% 50% 10%; /* Makes the edges irregular/spinning */
+}
+.spin-button:hover, .spin-button:focus {
+    background-color: gray;
+}
+
+.spin-button.is-featured {
+    background-color: gray;
+    color: white;
+    
+}
+
+.spin-button.is-featured:hover, .spin-button.is-featured:focus {
+    background-color:gray;
+    color: white;
+    
+}
+
+.author-checkbox-hidden {
+    display: none;
+}
+.author-checkbox-hidden:checked + .spin-button {
+    color: white;
+    background-color: #5aa7a7; /* Solid color when selected */
+    border-color: #3e7979; 
+    transform: rotate(0); 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(90, 167, 167, 0.7);
+}
+
+
+/* genere buttons  */
+
+
+ .genere-button {
+    /* Base Styles */
+    padding: 12px 30px;
+    font-size: 1.1em;
+    font-family: 'Roboto Mono' , sans-serif;
+    border: 1px solid  white; /* Initial border color */
+    background-color: transparent;
+    color: whitesmoke;
+    cursor: pointer;
+    /* Key: Add a smooth transition to border and color */
+    transition: all 0.5s ease; 
+}
+
+.genere-button:hover {
+    color: white;
+    background-color: lightslategray; /* Fill the button with color on hover */
+    /* Key: Use transform to rotate the button slightly */
+    transform: rotate(3deg);
+    /* Change the border style and color to give it a 'spin' feel */
+    border-color: whitesmoke; 
+    border-radius: 50% 10% 50% 10%; /* Makes the edges irregular/spinning */
+}
+.genere-button:hover, .genere-button:focus {
+    background-color: gray;
+}
+
+.genere-button.is-featured {
+    background-color: gray;
+    color: white;
+    
+}
+
+.genere-button.is-featured:hover, .genere-button.is-featured:focus {
+    background-color:gray;
+    color: white;
+    
+}
+
+.genere-checkbox-hidden {
+    display: none;
+}
+.genere-checkbox-hidden:checked + .genere-button {
+    color: white;
+    background-color: #5aa7a7; /* Solid color when selected */
+    border-color: #3e7979; 
+    transform: rotate(0); 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(90, 167, 167, 0.7);
+}
+
+
+
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    justify-content: space-around;
+
+}
+
+#textauthors{
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px ;
+    padding-top: 50px;
+}
+#textgeneres{
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px ;
+    padding-top: 50px;
+}
+
+/* body {
+  background: #1a1712;
+  font-family: "EB Garamond", serif;
+} */
+
+.center-wrap {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;             /* full viewport height */
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  flex-direction: column;    /* stack button under optional text if needed */
+}
+
+.babel-btn {
+  background: transparent;
+  /* border: 2px solid #5aa7a7; */
+  font-family: "EB Garamond", serif;
+  padding: 12px 26px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all .2s ease;
+  /* box-shadow: 0 0 6px rgba(0, 0, 0, 0.25); */
+  /* border-radius: 4px; */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.babel-btn:hover {
+    color: white;
+    text-decoration: none;
+  /* transform: translateY(-2px); */
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.35); */
+}
+
+.author-credit {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  margin: 0;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 18px;
+  color: whitesmoke;
+}
+h3{
+
+    color: whitesmoke;
+    padding-right: 20px;
+    font-size: larger;
+
+    
+
+}
+
+.example {
+  text-decoration: none; /* Removes the underline */
+}

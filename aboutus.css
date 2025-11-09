@@ -1,0 +1,129 @@
+/* ABOUT PAGE STYLING */
+.about-box {
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(85, 255, 229, 0.2);
+  margin-bottom: 60px;
+}
+
+.about-left, .about-right {
+  padding: 40px 60px;
+  color: #fff;
+}
+
+.about-left {
+  flex-basis: 60%;
+  background: rgba(20, 20, 20, 0.9);
+  text-align: left;
+}
+
+.about-right {
+  flex-basis: 40%;
+  background: #1b263b;
+  text-align: left;
+}
+
+.about-left h3, .about-right h3 {
+  color: #55ffe5;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-family: 'Roboto Mono', sans-serif;
+}
+
+.about-left p, .about-right p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+/* TEAM SECTION */
+.team-section {
+  margin-top: 60px;
+}
+
+.team-section h2 {
+  color: #55ffe5;
+  margin-bottom: 40px;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: rgba(20, 20, 20, 0.9);
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(85, 255, 229, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(85, 255, 229, 0.4);
+}
+
+.team-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.team-card h4 {
+  color: #fff;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.team-card p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.team-card a {
+  color: #55ffe5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.team-card a:hover {
+  color: #fff;
+}
+body{
+    background-color: black;
+
+}
+
+/* Background Layer */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("imgs/bgimg.jpg") center/cover no-repeat;
+  filter: brightness(0.3); /* dull effect */
+  z-index: -1;
+}
+
+h2{
+  text-align: center;
+}
+h1{
+  text-align: center;
+  color: beige;
+  padding-bottom: 40px;
+}

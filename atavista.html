@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Reset -->
+    <link rel="stylesheet" href="colours_reset.css" />
+    <!-- BootStrap -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+      integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"
+      crossorigin="anonymous"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      ::selection {
+        color: #1b263b;
+        background: beige;
+      }
+    </style>
+    <!-- <link rel="stylesheet" href="ata.js"> -->
+    <!-- Css style sheet -->
+    <link rel="stylesheet" href="atavista.css" />
+    <title>Atavista_Hackthon</title>
+  </head>
+  <body>
+    <!-- nav bar -->
+    <nav id="mainnavbar" class="navbar navbar-dark navbar-expand-md py-0 fixed-top" >
+      <a href="#" class="navbar-brand">BooKToK</a>
+      <button
+        class="navbar-toggler"
+        data-toggle="collapse"
+        data-target="#navlinks"
+        aria-label="toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navlinks">
+        <ul class="navbar-nav">
+
+          <li class="nav-item"><a href="aboutus.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+           <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+
+         <!-- <li class="nav-item"><a href="https://open.spotify.com/playlist/3OXuSh6be0kgYVaBE3G9bS?si=McuyMhFyTD6ZmXKNvweNJA" class="nav-link">spotify</a></li> -->
+
+        </ul>
+      </div>
+    </nav>
+    <!-- nav bar end -->
+    <div class="content">
+      <!-- <h1>BookTok</h1> -->
+
+
+
+  <!-- middle Section -->
+  <section class="hero">
+    <a href="maincont.html" id="babelBtn" class="babel-btn">Library of Babel</a>
+          <h2>
+        "The cleverest of all, in my opinion, is the man who calls himself a
+        fool at least once a month." - Fyodor Dostoevsky.
+      </h2>
+    <h3 class="author-credit">By Thalamatic</h3>
+  </section>
+
+
+      <p id="textauthors">Fav Authors</p>
+
+      <div class="form">
+    <input type="checkbox" id="author1" class="author-checkbox-hidden">
+    <label for="author1" class="spin-button author-btn">Fyodor Dostoevsky</label>
+
+    <input type="checkbox" id="author2" class="author-checkbox-hidden">
+    <label for="author2" class="spin-button author-btn">George Orwell</label>
+
+    <input type="checkbox" id="author3" class="author-checkbox-hidden">
+    <label for="author3" class="spin-button author-btn">Jane Austen</label>
+
+    <input type="checkbox" id="author4" class="author-checkbox-hidden">
+    <label for="author4" class="spin-button author-btn">Haruki Murakami</label>
+
+    <input type="checkbox" id="author5" class="author-checkbox-hidden">
+    <label for="author5" class="spin-button author-btn">Sun Tzu</label>
+
+    <input type="checkbox" id="author6" class="author-checkbox-hidden">
+    <label for="author6" class="spin-button author-btn">Stephen King</label>
+
+      </div>
+    </div>
+
+         <p id="textgeneres">Fav generes</p>
+
+      <div class="form">
+    <input type="checkbox" id="genere1" class="genere-checkbox-hidden">
+    <label for="genere1" class="spin-button genere-btn">Comedy</label>
+
+    <input type="checkbox" id="genere2" class="genere-checkbox-hidden">
+    <label for="genere2" class="spin-button genere-btn">Fiction</label>
+
+    <input type="checkbox" id="genere3" class="genere-checkbox-hidden">
+    <label for="genere3" class="spin-button genere-btn">Fantasy</label>
+
+    <input type="checkbox" id="genere4" class="genere-checkbox-hidden">
+    <label for="genere4" class="spin-button genere-btn">Thriller</label>
+
+    <input type="checkbox" id="genere5" class="genere-checkbox-hidden">
+    <label for="genere5" class="spin-button genere-btn">Horror</label>
+
+    <input type="checkbox" id="genere6" class="genere-checkbox-hidden">
+    <label for="genere6" class="spin-button genere-btn">Philosophy</label>
+
+    <input type="checkbox" id="genere6" class="genere-checkbox-hidden">
+    <label for="genere6" class="spin-button genere-btn">Mystery</label>
+
+    <input type="checkbox" id="genere6" class="genere-checkbox-hidden">
+    <label for="genere6" class="spin-button genere-btn">Sci-Fi</label>
+
+      </div>
+    </div>
+
+
+
+<!-- hacker text on main button  -->
+<script>
+(function(){
+  const letters = "abcdefghijklmnopqrstuvwxyz ";
+  const el = document.getElementById('babelBtn');
+  const original = el.textContent;
+  el.innerHTML = '';
+  const chars = Array.from(original).map(ch => {
+    const s = document.createElement('span');
+    s.textContent = ch;
+    el.appendChild(s);
+    return s;
+  });
+
+  let animId = null;
+  function randChar(){ return letters[Math.floor(Math.random()*letters.length)]; }
+
+  function scramble(){
+    cancelAnimationFrame(animId);
+    const start = performance.now();
+    const duration = 800;
+    const perDelay = 15;
+
+    function frame(now){
+      const t = now - start;
+      chars.forEach((span,i)=>{
+        const localT = Math.max(0,t-i*perDelay);
+        if(localT < duration*0.7){
+          span.textContent = randChar();
+        } else {
+          span.textContent = original[i];
+        }
+      });
+
+      if(t < duration+chars.length*perDelay){
+        animId = requestAnimationFrame(frame);
+      }
+    }
+    animId = requestAnimationFrame(frame);
+  }
+
+  el.addEventListener('mouseenter',scramble);
+})();
+</script>
+<!-- hacker text end on main button  -->
+
+
+<!-- navbar code js for fade in bg -->
+<script>
+    const navbar = document.getElementById('mainnavbar');
+
+    const scrollThreshold = 45; 
+    function handleScroll() {
+        if (window.scrollY > scrollThreshold) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    }
+
+    window.addEventListener('scroll', handleScroll);
+
+    // Run once on load to handle cases where the page loads scrolled down
+    handleScroll(); 
+</script>
+  </body>
+</html>
