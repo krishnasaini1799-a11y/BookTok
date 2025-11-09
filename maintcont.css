@@ -186,7 +186,7 @@ body { animation: fadeIn 0.5s ease-in-out forwards; opacity: 1; }
     #ffc6ff,   /* pink tint */
     #ffadad
   );
-  -webkit-background-clip: text;
+  -webkit-background-clip: text; 
   -webkit-text-fill-color: transparent;
   background-size: 400%;
   animation: gradientShift 10s linear infinite;
