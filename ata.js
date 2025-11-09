@@ -19,22 +19,22 @@ document.addEventListener("DOMContentLoaded", () => {
     console.error(msg);
   }
 
-  function toEmbedSpotify(url) {
-    if (!url) return "";
-    try {
-      const u = new URL(url);
-      if (u.pathname.startsWith("/embed/")) return url;
-      const parts = u.pathname.split("/").filter(Boolean);
-      if (parts.length >= 2) {
-        const kind = parts[0];
-        const id = parts[1].split("?")[0];
-        return `https://open.spotify.com/embed/${kind}/${id}`;
-      }
-      return url;
-    } catch (err) {
-      return url;
-    }
-  }
+  // function toEmbedSpotify(url) {
+  //   if (!url) return "";
+  //   try {
+  //     const u = new URL(url);
+  //     if (u.pathname.startsWith("/embed/")) return url;
+  //     const parts = u.pathname.split("/").filter(Boolean);
+  //     if (parts.length >= 2) {
+  //       const kind = parts[0];
+  //       const id = parts[1].split("?")[0];
+  //       return `https://open.spotify.com/embed/${kind}/${id}`;
+  //     }
+  //     return url;
+  //   } catch (err) {
+  //     return url;
+  //   }
+  // }
 
   async function loadBooks() {
     try {
@@ -56,33 +56,43 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function generateSlides() {
+
+
     if (!feed) return;
     feed.innerHTML = "";
     const shuffled = books.slice().sort(() => Math.random() - 0.5);
 
     shuffled.forEach((book, i) => {
-      const title = book.title || "Untitled";
-      const summary = book.summary || "No summary provided.";
-      const cover = book.cover || "";
-      const playlistRaw = book.playlist || "";
-      const playlist = toEmbedSpotify(playlistRaw);
+  const title = book.title || "Untitled";
+  const summary = book.summary || "No summary provided.";
+  const cover = book.cover || "";
 
-      const slide = document.createElement("section");
-      slide.className = "book-slide";
-      slide.style.backgroundImage = cover ? `url('${cover}')` : "linear-gradient(#222,#111)";
-      slide.setAttribute("data-index", i);
+  const slide = document.createElement("section");
+  slide.className = "book-slide";
+  slide.style.backgroundImage = cover ? `url('${cover}')` : "linear-gradient(#222,#111)";
+  slide.setAttribute("data-index", i);
 
-      const safeTitle = title.replace(/</g, "&lt;");
-      const safeSummary = summary.replace(/</g, "&lt;");
+  const safeTitle = title.replace(/</g, "&lt;");
+  const safeSummary = summary.replace(/</g, "&lt;");
 
-      slide.innerHTML = `
-        <div class="summary-box">
-          <h2>${safeTitle}</h2>
-          <p>${safeSummary}</p>
-        </div>
-        ${ playlist ? `<iframe src="${"https://open.spotify.com/embed/playlist/3OXuSh6be0kgYVaBE3G9bS"
-}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>` : "" }
-      `;
+ slide.innerHTML = `
+  <div class="summary-box">
+    <h2>${safeTitle}</h2>
+    <p>${safeSummary}</p>
+  </div>
+
+  <div class="action-panel">
+    <button class="action-btn like"><i class="fa-solid fa-thumbs-up"></i></button>
+    <button class="action-btn dislike"><i class="fa-solid fa-thumbs-down"></i></button>
+    <button class="action-btn share"><i class="fa-solid fa-share-nodes"></i></button>
+    <button class="action-btn save"><i class="fa-solid fa-bookmark"></i></button>
+  </div>
+
+`;
+
+
+
+
       feed.appendChild(slide);
     });
 
@@ -128,4 +138,58 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   loadBooks();
+
+
+  // GLOBAL CLICK HANDLER for all dynamically generated buttons
+document.addEventListener("click", (e) => {
+  const likeBtn = e.target.closest(".like");
+  const dislikeBtn = e.target.closest(".dislike");
+  const shareBtn = e.target.closest(".share");
+
+  // ❤️ like button toggle
+  if (likeBtn) {
+    likeBtn.classList.toggle("liked");
+    // optional: make sure only one is active
+    const siblingDislike = likeBtn.closest(".action-panel")?.querySelector(".dislike");
+    if (siblingDislike) siblingDislike.classList.remove("disliked");
+  }
+
+  // 💀 dislike button toggle
+  if (dislikeBtn) {
+    dislikeBtn.classList.toggle("disliked");
+    const siblingLike = dislikeBtn.closest(".action-panel")?.querySelector(".like");
+    if (siblingLike) siblingLike.classList.remove("liked");
+  }
+
+  // 📤 share button copies summary
+  if (shareBtn) {
+    const slide = shareBtn.closest(".book-slide");
+    if (!slide) return;
+    const title = slide.querySelector("h2")?.innerText.trim() || "Untitled";
+    const summary = slide.querySelector("p")?.innerText.trim() || "";
+    const textToCopy = `📖 ${title}\n\n${summary}`;
+
+    navigator.clipboard.writeText(textToCopy)
+      .then(() => {
+        // quick feedback
+        shareBtn.style.color = "#4fe0b0";
+        shareBtn.style.transform = "scale(1.2)";
+        setTimeout(() => {
+          shareBtn.style.color = "";
+          shareBtn.style.transform = "";
+        }, 500);
+      })
+      .catch(err => console.error("Clipboard copy failed:", err));
+  }
 });
+
+});
+
+// bubble hover thingy
+// const bubble = document.querySelector('.music-bubble');
+// bubble.addEventListener('click', () => {
+//   bubble.classList.toggle('active');
+// });
+
+
+

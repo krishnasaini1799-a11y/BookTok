@@ -5,6 +5,56 @@
   --text: #eaeaea;
   font-family: 'Roboto Mono', monospace;
 }
+/* hiding scroll bar  */
+/* Hide scrollbar visuals globally */
+::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* cursor to bubble */
+body, a, button, input, textarea {
+  cursor: none !important;
+}
+
+body {
+  cursor: none;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s ease;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25),
+             0 0 4px rgba(255, 255, 255, 0.3);
+       mix-blend-mode: difference; /* optional: makes it visible on both light/dark backgrounds */
+       pointer-events: none;
+
+}
+
+/* Glow animation when hovering clickable elements */
+.cursor.hover {
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 215, 100, 0.4); /* soft golden glow */
+  border-color: rgba(255, 215, 100, 0.8);
+  box-shadow: 0 0 15px rgba(255, 215, 100, 0.6);
+}
+
 
 /* base */
 * { box-sizing: border-box; }
@@ -23,12 +73,168 @@ body { animation: fadeIn 0.5s ease-in-out forwards; opacity: 1; }
 @keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
 
 /* NavBar */
+.menu-wrapper {
+  position: relative;
+  padding-top: 10px;
+
+}
+
+/* horizontal menu beside the hamburger */
+.menu-side {
+  position: absolute;
+  /* padding-top: 5px; */
+  top: 50%;
+  right: 110%;
+  transform: translateY(-50%) translateX(10px); /* slight offset for animation */
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  /* background + blur */
+  background: rgba(25, 25, 25, 0.25); /* 👈 lower the opacity here for more transparency */
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  border-radius: 12px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  z-index: 999;
+  /* animation setup */
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  top: calc(50% + 5px);
+
+
+
+}
+.menu-side:focus{
+  outline: none;
+  box-shadow: none;
+}
+
+/* visible state */
+.menu-side.show {
+  display: flex;
+  opacity: 1;
+  transform: translateY(-50%) translateX(0); /* slides in smoothly */
+  animation: popIn 0.25s ease;
+
+
+}
+@keyframes popIn {
+  0% {
+    transform: translateY(-50%) translateX(15px) scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(-50%) translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+
+/* links style */
+.menu-side .nav-link {
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.menu-side .nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffd86e;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(1.6) contrast(1.4);
+  border-color: #020611;
+
+
+}
+
+.navbar-toggler:hover .navbar-toggler-icon {
+  filter: brightness(2) contrast(1.6) drop-shadow(0 0 4px rgba(29, 8, 8, 0.4));
+}
+
+
+
 #mainnavbar {
   font-size: 1.1rem;
   font-weight: 400;
   background-color: transparent !important;
-  transition: background-color 0.45s ease-in-out;
+  /* transition: background-color 0.45s ease-in-out; */
 }
+/* logo changes */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+  background: linear-gradient(
+    90deg,
+    #ffadad,   /* coral */
+    #ffd6a5,   /* warm peach */
+    #fdffb6,   /* soft yellow */
+    #9bf6ff,   /* light cyan */
+    #a0c4ff,   /* sky blue */
+    #bdb2ff,   /* lavender */
+    #ffc6ff,   /* pink tint */
+    #ffadad
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 400%;
+  animation: gradientShift 10s linear infinite;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
+  transition: text-shadow 0.3s ease;
+  opacity: 0.95;
+}
+
+
+
+.navbar-brand:hover {
+  text-shadow:
+    0 0 5px rgba(255, 255, 255, 0.7),
+    0 0 55px rgba(255, 255, 255, 0.5);
+  animation: gradientShift 3s linear infinite; /* was 10s → now faster */
+}
+
+/* animated gradient shift */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+/* gentle idle shimmer */
+@keyframes booktokGlowIdle {
+  0% { background-position: 0% center; filter: brightness(0.6); }
+  50% { background-position: 100% center; filter: brightness(1); }
+  100% { background-position: 0% center; filter: brightness(0.8); }
+}
+
+/* stronger hover shimmer */
+@keyframes booktokGlowActive {
+  0% { background-position: 0% center; filter: brightness(1); }
+  50% { background-position: 100% center; filter: brightness(1.2); }
+  100% { background-position: 0% center; filter: brightness(1); }
+}
+
+
+/* logo changes end */
+
 #mainnavbar.scrolled { background-color: rgba(0,0,0,0.9) !important; box-shadow: 0 2px 5px rgba(0,0,0,0.45); }
 #mainnavbar .navbar-brand { font-size: 1.7rem; color: bisque; font-weight: 800; }
 #mainnavbar .nav-link { color: gainsboro; font-size: 1rem; padding-left: 20px; }
@@ -40,8 +246,14 @@ body::before {
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
   background: url("imgs/bgimg.jpg") center/cover no-repeat fixed;
-  filter: brightness(0.25);
+  filter: brightness(0.4);
   z-index: -1;
+    content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.635); /* tweak opacity */
+  pointer-events: none;
+  z-index: 0;
 }
 
 /* feed & slides */
@@ -67,27 +279,29 @@ body::before {
   align-items: center;
   animation: slideFade 0.6s ease-in-out;
   /* filter: brightness(0.25); */
+  position: relative;  /* makes .action-panel anchor to each slide */
+  overflow: visible;   /* prevent clipping */
 
 }
+
+
 
 @keyframes slideFade { from { opacity: 0; transform: translateY(10px)} to { opacity: 1; transform: translateY(0)} }
 
 .summary-box {
-  background: var(--#F5DEB3);
-  color: black;
-  width: 70%;
+  position: relative;
+
   max-width: 900px;
-  padding: 22px;
-  border-radius: 14px;
-  font-size: 1.09rem;
+  margin: 40px auto;
+  padding: 36px 40px;
+  background: rgba(10,10,10,0.78); /* dark semi-opaque */
+  color: #f4f4f4;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
   line-height: 1.6;
-  font-weight: 800;
+  font-size: 20px;
+  font-weight: 500;
   text-align: center;
-  backdrop-filter: blur(18px);
-  margin-bottom: 18px;
-  box-shadow: 0 8px 30px rgba(0,0,0,0.45);
-  text-shadow: 0 0 1.5px whitesmoke;
-  font-family:   Arial, Helvetica, sans-serif , sans-serif;
   
 }
 
@@ -108,3 +322,170 @@ iframe {
   iframe { width: 90%; height: 160px; }
   #mainnavbar .nav-link { display: none; } /* hide for mobile collapse */
 }
+
+
+
+/* music bubble spotify */
+.music-container {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  will-change: transform, opacity;
+  transition: opacity 0.4s ease;
+}
+
+
+/* refined glass bubble */
+.music-frame {
+  width: 400px;
+  height: 95px; /* tighter fit */
+  border-radius: 18px;
+  overflow: hidden;
+/* background: rgba(255, 255, 255, 0.15); */
+  /* backdrop-filter: blur(12px) saturate(140%); */
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+
+}
+
+/* iframe fill */
+.music-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 18px;
+  opacity: 0.96;
+}
+
+/* hover glow (subtle gold) */
+.music-frame:hover {
+  box-shadow: 0 0 15px rgba(255, 216, 100, 0.088);
+  transform: translateY(-3px);
+}
+
+/* smaller version for mobile */
+@media (max-width: 600px) {
+  .music-frame {
+    width: 250px;
+    height: 72px;
+    bottom: 12px;
+    right: 12px;
+  }
+}
+
+
+
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 15px rgba(255, 215, 100, 0.2); }
+  50% { box-shadow: 0 0 25px rgba(255, 215, 100, 0.4); }
+  100% { box-shadow: 0 0 15px rgba(255, 215, 100, 0.2); }
+}
+
+.music-bubble.playing {
+  animation: pulse 2.5s infinite ease-in-out;
+}
+
+
+
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0,0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+/* for like displine panel */
+/* fixed panel always visible on right */
+.book-slide {
+  position: relative;
+  overflow: visible;
+}
+
+.action-panel {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + 470px); /* adjust this if needed */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  /* match summary box style */
+  background: rgba(10,10,10,0.78); /* dark semi-opaque */
+  color: #f4f4f4;
+    border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 16px 12px;
+  transition: all 0.25s ease;
+  z-index: 100;
+}
+.action-panel {
+  background: rgba(10,10,10,0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+
+/* subtle lift when hovered */
+/* .action-panel:hover {
+  transform: translateY(-50%) scale(1.03);
+} */
+
+/* buttons */
+.action-btn {
+  background: none;
+  border: none;
+  color: #f4f4f4;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.action-btn:hover {
+  /* color: #4fe0b0; */
+  transform: scale(1.2);
+}
+
+
+.action-btn:active {
+  transform: scale(0.9);
+  color: #6affc8;
+  text-shadow: 0 0 8px rgba(79, 224, 176, 0.5);
+}
+
+/* remove the blue browser focus ring */
+.action-btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* when liked */
+.action-btn.liked {
+  color: #4fe0b0; /* your green accent */
+  transform: scale(1.2);
+  text-shadow: 0 0 8px rgba(79, 224, 176, 0.6);
+}
+.action-btn.disliked {
+  color: #ff5757;
+  transform: scale(1.2);
+  text-shadow: 0 0 8px rgba(255, 87, 87, 0.6);
+}
+
+
+
+
+
+
+
+
+
+
