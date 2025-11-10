@@ -66,7 +66,7 @@
   {
     "title": "Angel And Demons",
     "summary": "In a fast-paced thriller, a symbologist becomes entangled in a high-stakes investigation involving secret societies, ancient symbols, and a race against time, navigating a world of intrigue, puzzles, and hidden meanings while uncovering connections between history, science, and human ambition, all conveyed without revealing specific plot twists or outcomes, allowing readers to experience suspense, mystery, and intellectual challenge, ultimately offering a gripping and thought-provoking story that combines historical context, problem-solving, and thrilling adventure while exploring themes of knowledge, power, and the pursuit of truth.",
-    "cover": "imgs/ange.jpg",
+    "cover": "imgs/danbrown.jpg",
     "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
   }
 
@@ -82,7 +82,7 @@
     {
     "title": "Meditations",
     "summary": "This reflective and philosophical work offers timeless insights into personal ethics, self-discipline, and resilience, presenting the thoughts of a Roman emperor on how to navigate life with wisdom, clarity, and virtue, emphasizing the importance of self-awareness, rational thinking, and maintaining perspective in the face of challenges, while exploring themes of inner strength, moral responsibility, and the transient nature of external circumstances, all conveyed in a way that encourages reflection and personal growth without revealing specific historical events, allowing readers to engage with universal lessons on character, mindfulness, and the cultivation of a balanced and purposeful life, ultimately providing guidance on how to approach difficulties, relationships, and personal development with integrity, calm, and thoughtful consideration.",
-    "cover": "imgs/medit.jpg",
+    "cover": "imgs/meditate.jpg",
     "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
   }
   ,
@@ -104,7 +104,7 @@
     {
     "title": "The Hitchhikers Guide To The Galaxy",
     "summary": "The Hitchhikers Guide to the Galaxy by Douglas Adams is a comedic sci-fi adventure that begins when Earth is unexpectedly destroyed to make way for a hyperspace bypass. Arthur Dent, an ordinary human, is rescued at the last second by his friend Ford Prefect, an alien researcher for a travel guidebook called The Hitchhiker’s Guide to the Galaxy. Together they embark on a chaotic journey through space aboard a stolen spaceship, meeting eccentric characters like Zaphod Beeblebrox, Trillian, and Marvin the paranoid android. As they travel from planet to planet, Arthur learns about the absurdity of the universe, the mysteries of existence, and the ultimate question of life, the universe, and everything — whose answer, bafflingly, is forty-two. Mixing sharp wit with philosophical humor, the book is a brilliant satire on technology, bureaucracy, and the human search for meaning, reminding readers not to panic and always know where their towel is.",
-    "cover": "imgs/guidetogalaxy.jpg",
+    "cover": "imgs/galaxy.jpg",
     "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
   }
 
@@ -142,9 +142,80 @@
 
          ,
     {
+    "title": " House Of Leaves ",
+    "summary": "House of Leaves by Mark Z. Danielewski is a haunting, multi-layered novel that pushes the boundaries of storytelling itself. It begins with a man named Johnny Truant who discovers a mysterious manuscript written by a blind old man named Zampanò. The manuscript analyzes a documentary film called 'The Navidson Record' — a film that may or may not even exist. The film tells the story of Will Navidson, a photojournalist who moves into a new home with his family, only to discover something impossible: their house is bigger on the inside than it is on the outside. The dimensions keep shifting, corridors appear where there were none, and a cold, echoing hallway extends into a darkness that seems infinite. As Navidson and his family try to explore the house, the structure begins to test their sanity, unraveling their sense of safety, love, and reality itself. Meanwhile, Johnny’s own descent into obsession mirrors the chaos of the manuscript, as strange events start bleeding into his life. The novel plays with unconventional layouts, crossed-out passages, and pages that twist, mirror, or spiral — turning the act of reading into a physical experience of fear and confusion. 'House of Leaves' is not just a horror novel; it’s an exploration of perception, trauma, and the way stories distort truth. It leaves readers questioning what’s real, what’s imagined, and whether the real horror lies in the house—or in the mind trying to understand it.",
+    "cover": "imgs/leaves.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+           ,
+    {
     "title": " The Stranger ",
     "summary": "The Stranger by Albert Camus follows Meursault, a detached and emotionally indifferent man living in French-Algeria, whose simple life takes a dark turn after he commits a shocking act of violence. Told in a calm, almost emotionless tone, the story explores how society judges him — not only for his crime but for his lack of conventional feelings, especially toward his mother’s death. As Meursault faces trial, his indifference becomes the focus, raising questions about morality, meaning, and what it truly means to be human. Through his perspective, The Stranger delves into existentialism and the absurd — portraying life as inherently meaningless yet demanding that we find our own sense of truth and freedom within it.",
-    "cover": "imgs/stranger.jpg",
+    "cover": "imgs/thestranger.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+           ,
+    {
+    "title": " Invisible Cities ",
+    "summary": "Invisible Cities by Italo Calvino is a lyrical and imaginative exploration of memory, desire, and human perception. The novel is framed as a series of conversations between the explorer Marco Polo and the emperor Kublai Khan. In each chapter, Polo describes a different city he has supposedly visited, but each one feels more like a metaphor than a place. There are cities made of mirrors, cities that exist only in memory, cities that repeat themselves, and cities built from the dreams of their inhabitants. Through these surreal descriptions, Calvino reflects on the nature of civilization — how cities represent human longing, decay, and imagination. The book plays with ideas of storytelling itself: whether Polo’s cities are real or invented becomes less important than what they reveal about how people experience space and meaning. Beneath its abstract beauty, Invisible Cities is about connection and communication — how language, culture, and dreams shape our understanding of the world. It’s a book that can be read endlessly, each time revealing new reflections of the reader’s own thoughts and emotions, like wandering through a city built from memory and metaphor.",
+    "cover": "imgs/invisible.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+           ,
+    {
+    "title": "The Hunger Games",
+    "summary": "The Hunger Games Trilogy by Suzanne Collins is a powerful dystopian saga about survival, rebellion, and the cost of freedom. Set in the nation of Panem — a futuristic society built on extreme inequality — the story follows Katniss Everdeen, a young girl from the poorest district who becomes a reluctant symbol of resistance against a totalitarian regime. Each year, the Capitol forces children from its districts to compete in the Hunger Games, a televised battle to the death designed to entertain the rich and control the poor. When Katniss volunteers to take her sister’s place, her defiance sparks something larger than herself — a movement that challenges the foundations of power. Across the trilogy, the story explores the manipulation of media, the moral cost of rebellion, and the human need for hope even in the darkest conditions. Written with emotional intensity and social commentary, The Hunger Games Trilogy blends action, political intrigue, and introspection into a story about finding humanity in a dehumanized world. It’s not just a fight for survival, but a fight for meaning, identity, and the right to choose one’s own fate.",
+    "cover": "imgs/hunger.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+           ,
+    {
+    "title": " S. (Ship of Theseus) ",
+    "summary": "S. (Ship of Theseus) by J.J. Abrams and Doug Dorst is a mind-bending literary experiment disguised as an old library book. The novel’s core is 'Ship of Theseus,' written by a mysterious author named V.M. Straka, but the real story unfolds in the margins — where two readers, Jen and Eric, communicate through handwritten notes, postcards, and other ephemera tucked between the pages. As they analyze the cryptic novel, they begin uncovering clues about Straka’s true identity, a secret organization, and a conspiracy that stretches across time and ideology. The book itself is an artifact: filled with color-coded notes, letters, maps drawn on napkins, and newspaper clippings, making the act of reading it feel like solving a real mystery. 'S.' explores identity, authorship, and how stories connect people across generations. The 'Ship of Theseus' narrative questions whether a person remains the same after being changed by experience — much like the philosophical paradox it’s named after. Layered with metafiction, romance, and espionage, the book blurs fiction and reality, turning the reader into an active participant. It’s not just a novel — it’s an experience, a riddle, and a love letter to the power of storytelling itself.",
+    "cover": "imgs/S.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+             ,
+    {
+    "title": "Maze Runner",
+    "summary": "The Maze Runner Trilogy by James Dashner is a fast-paced dystopian adventure that blends mystery, survival, and psychological tension. It begins when a teenage boy named Thomas wakes up in a place called the Glade, surrounded by towering stone walls that form an ever-shifting maze. He has no memory of who he is or how he got there — and neither do the other boys trapped with him. Their only goal: solve the maze and escape. But the maze is full of deadly creatures and shifting patterns that defy logic. As Thomas searches for answers, he begins to suspect that their situation is part of something much larger — a dangerous experiment tied to the fate of the outside world. Across the trilogy, the story evolves from survival in the maze to uncovering the truth about the society that created it. Themes of identity, trust, and sacrifice run deep, showing how far people will go to protect one another when everything is falling apart. The Maze Runner is part mystery, part action thriller, and part emotional coming-of-age journey — a story about memory, control, and the human will to keep running even when the path ahead is unknown.",
+    "cover": "imgs/maze.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+               ,
+    {
+    "title": "Vagabond",
+    "summary": "Vagabond by Takehiko Inoue is an epic samurai manga inspired by the life of Miyamoto Musashi, Japan’s most legendary swordsman. It follows Shinmen Takezo — a wild, violent young man searching for purpose in a world shaped by war and survival. After being branded a criminal and reborn under the name Musashi, he sets out on a journey to become the strongest under the sun. But as he faces countless duels and rivals, his journey turns inward — becoming less about defeating others and more about understanding himself. The series blends brutal action with deep philosophical reflection, exploring the nature of strength, fear, ego, and enlightenment. Inoue’s hand-drawn art is breathtakingly detailed, capturing both the beauty and savagery of feudal Japan. Every panel feels alive, filled with movement and emotion. 'Vagabond' isn’t just a samurai story; it’s a meditation on life itself — on how true mastery isn’t about power or fame, but peace and self-acceptance. Through Musashi’s transformation from a beast driven by rage to a man searching for meaning, the manga delivers one of the most profound journeys in all of graphic literature.",
+    "cover": "imgs/vagab.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+               ,
+    {
+    "title": "Oyasumi punpun",
+    "summary": "Oyasumi Punpun by Inio Asano is a deeply emotional coming-of-age manga that explores the beauty and cruelty of growing up. It follows Punpun Punyama, an ordinary boy depicted as a simple bird-like figure, as he navigates childhood, adolescence, and adulthood in a world that feels both mundane and overwhelming. What begins as a lighthearted slice-of-life slowly transforms into a raw and unsettling portrait of depression, trauma, and the search for meaning. Through surreal imagery and painfully realistic storytelling, Asano captures how innocence erodes under the weight of expectation, loneliness, and love that never quite works out. The story doesn’t rely on fantasy — its horror lies in the ordinary, in the quiet sadness of life’s small failures and fleeting hopes. Every character feels painfully human, flawed, and fragile. Oyasumi Punpun is both beautiful and devastating — a story about the disconnect between who we are and who we wish to be. It’s not a comforting read, but it’s an unforgettable one, offering one of the most honest depictions of growing up and losing yourself along the way.",
+    "cover": "imgs/punpun.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+               ,
+    {
+    "title": "48 Laws of Power",
+    "summary": "The 48 Laws of Power by Robert Greene is a modern classic on strategy, influence, and human behavior. Drawing from history, philosophy, and psychology, Greene distills centuries of political maneuvering into forty-eight laws that reveal how power truly operates. Each law is illustrated through stories of rulers, generals, artists, and thinkers—from Sun Tzu to Napoleon—showing how mastery of human nature can lead to success or ruin. The book explores themes like manipulation, timing, image, and restraint, teaching readers not just how to gain power, but how to defend themselves against it. It doesn’t glorify deceit or cruelty, but presents power as a neutral force—something that can corrupt or empower depending on intent. The tone is elegant, detached, and cautionary, like a guide written for both kings and outsiders. Beneath the ruthless surface, it’s about self-awareness: understanding people, reading social dynamics, and knowing when to act—or when to disappear. The 48 Laws of Power remains one of the most influential books on leadership and psychology, both praised for its insight and feared for its honesty about how the world really works.",
+    "cover": "imgs/power.jpg",
+    "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
+  }
+
+                 ,
+    {
+    "title": "Game Of Thrones",
+    "summary": "A Song of Ice and Fire by George R.R. Martin is a vast, brutal tapestry of power, loyalty, and human ambition, woven through a world that feels both mythic and painfully real. Across the fractured lands of Westeros, noble houses rise and fall in their pursuit of the Iron Throne — a symbol of ultimate power that promises everything and destroys just as much. From frozen wastelands guarded by ancient watchmen to sun-drenched kingdoms drowning in intrigue, the series traces the paths of rulers, warriors, and wanderers as they navigate a world where honor is rare, and survival is an art. Beneath the politics and war, there’s an older magic stirring — dragons waking from myth, and a cold darkness creeping beyond the edge of the known world. Yet the true heart of the story isn’t just kingdoms or crowns, but the people trapped within their weight — flawed, fragile, and hungry for meaning in a world that devours hope. A Song of Ice and Fire is a story about what power does to the human soul, about legacy, desire, and the thin line between heroism and ruin. It’s not just fantasy — it’s a mirror held up to the fire and ice inside us all.",
+    "cover": "imgs/got.jpg",
     "playlist": "https://open.spotify.com/embed/playlist/37i9dQZF1DX6VDO8a6cQME"
   }
 ]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Page</title>
+  <link rel="stylesheet" href="community.css"> 
+  <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet">
+  <script type="module" src="community.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">Book Community</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Connect With Us</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="login.html">login</a></li>
+        <!-- <li><a href="community.html" class="active">Community</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <section class="community-section">
+    <div class="form-container">
+      <h2>Share Your Book Summary 📚</h2>
+      <form id="summaryForm">
+        <input type="text" id="bookTitle" placeholder="Enter Book Title" required>
+        <textarea id="bookSummary" placeholder="Write your summary..." required></textarea>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+
+    <div class="summaries-container">
+      <h2>Community Summaries</h2>
+      <div id="summariesList" class="summaries-list">
+        <!-- Summaries will appear here -->
+      </div>
+    </div>
+  </section>
+
+    <p> Book Community | Made with ❤️ by thalamatic</p>
+    <button id="clearSummaries" class="btn">Clear All Summaries</button>
+
+  
+</body>
+</html>
