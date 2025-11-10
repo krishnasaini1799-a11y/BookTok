@@ -52,6 +52,59 @@ body {
 
 
 
+
+
+/* NavBar */
+#mainnavbar {
+    font-size: 1.5rem;
+    font-weight: lighter;
+    background-color: transparent !important; 
+    /* Set the transition for the smooth fade effect */
+    transition: background-color 0.45s ease-in-out;
+}
+
+#mainnavbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important; 
+    /* Optional: Add a subtle box-shadow for depth on scroll */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+#mainnavbar .navbar-brand {
+    font-size: 2rem;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: red;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+#contmain{
+  padding-top: 5%;
+}
+
+#mainnavbar .nav-link {
+    color: white;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    padding-left: 30px;
+    font-size:medium ;
+    font-size: 1.2rem;
+    padding-top: 10px;
+  text-decoration: none;
+
+}
+
+#mainnavbar .nav-link:hover {
+    color: tan;
+}
+#mainnavbar .navbar-brand{
+    font-weight: 400;
+}
+
+/* End Nav */
+
+
 /* ABOUT PAGE STYLING */
 .about-box {
   display: flex;
@@ -155,23 +208,34 @@ body {
 .team-card a:hover {
   color: #fff;
 }
-body{
-    background-color: black;
 
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* Set the background image */
+    background-image: url('imgs/bgimg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: black;
+    
+  
 }
-
-/* Background Layer */
-body::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: url("imgs/bgimg.jpg") center/cover no-repeat;
-  filter: brightness(0.3); /* dull effect */
-  z-index: -1;
-}
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+   background: url("imgs/bgimg.jpg") center/cover no-repeat;
+   /* background: url("imgs/bgimg.jpg") center/auto repeat; */
+   background-attachment: fixed;
+    filter: brightness(0.25) ; /* dull effect */
+    z-index: -1; /* stays behind content */
+  }
 
 h2{
   text-align: center;

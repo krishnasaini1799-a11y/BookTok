@@ -1,3 +1,56 @@
+/* nacbar */
+/* NavBar */
+#mainnavbar {
+    font-size: 1.5rem;
+    font-weight: lighter;
+    background-color: transparent !important; 
+    /* Set the transition for the smooth fade effect */
+    transition: background-color 0.45s ease-in-out;
+}
+
+#mainnavbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important; 
+    /* Optional: Add a subtle box-shadow for depth on scroll */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+#mainnavbar .navbar-brand {
+    font-size: 2rem;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: red;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+#mainnavbar .nav-link {
+    color: white;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    padding-left: 30px;
+    font-size:medium ;
+    font-size: 1.2rem;
+    padding-top: 10px;
+    text-decoration: none;
+
+
+}
+
+#mainnavbar .nav-link:hover {
+    color: tan;
+}
+#mainnavbar .navbar-brand{
+    font-weight: 400;
+}
+
+
+
+/* End Nav */
+
+
+
+
 /* --- Global Styles & Font Import --- */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap');
 

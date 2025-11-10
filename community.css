@@ -1,14 +1,139 @@
-/* ---------- COMMUNITY PAGE ---------- */
-.community-section {
-  min-height: 100vh;
-  background: rgba(20, 20, 20, 0.9);
-  color: white;
-  padding: 60px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   font-family: 'Roboto Mono', sans-serif;
+}
+
+/* hiding scroll bar  */
+/* Hide scrollbar visuals globally */
+::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+/* cursor to bubble */
+body, a, button, input, textarea {
+  cursor: none !important;
+}
+
+body {
+  cursor: none;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+   width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s ease;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25),
+              0 0 4px rgba(255, 255, 255, 0.3);
+                mix-blend-mode: difference; /* optional: makes it visible on both light/dark backgrounds */
+                pointer-events: none;
+
+}
+
+/* Glow animation when hovering clickable elements */
+.cursor.hover {
+  width: 21px;
+  height: 21px;
+  background: rgba(255, 215, 100, 0.4); /* soft golden glow */
+  border-color: rgba(255, 215, 100, 0.8);
+  box-shadow: 0 0 15px rgba(255, 215, 100, 0.6);
+}
+
+
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #0d0d0d;
+  font-size: 15px;
+  color: #fff;
+  position: relative; /* for ::before background */
+  min-height: 100vh; /* ensures body always fills viewport */
+}
+
+body::before {
+  content: "";
+  position: fixed; /* changed from absolute to fixed so it always fills viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("imgs/bgimg.jpg") center/cover no-repeat;
+  filter: brightness(0.3);
+  z-index: -1;
+}
+
+/* navbar */
+* NavBar */
+#mainnavbar {
+    font-size: 1.5rem;
+    font-weight: lighter;
+    background-color: transparent !important; 
+    /* Set the transition for the smooth fade effect */
+    transition: background-color 0.45s ease-in-out;
+}
+
+#mainnavbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important; 
+    /* Optional: Add a subtle box-shadow for depth on scroll */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+#mainnavbar .navbar-brand {
+    font-size: 2rem;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: red;
+    text-align: center;
+
+}
+
+#mainnavbar .nav-link {
+    color: white;
+    font-family:'Roboto Mono' ,sans-serif ;
+    color: gainsboro;
+    text-align: center;
+    padding-left: 30px;
+    font-size:medium ;
+    font-size: 1.2rem;
+    padding-top: 10px;
+
+
+}
+a{
+  text-decoration: none; /* Removes the underline */
+}
+
+#mainnavbar .nav-link:hover {
+    color: tan;
+}
+#mainnavbar .navbar-brand{
+    font-weight: 400;
+}
+/* navbar end */
+
+/* ---------- COMMUNITY PAGE ---------- */
+
+section{
+justify-self: center;
+align-self: center;
+padding-top: 10%;
 }
 
 .form-container {
@@ -37,7 +162,7 @@
 }
 
 #summaryForm button {
-  background: #55ffe5;
+  background: whitesmoke;
   color: #000;
   padding: 10px 20px;
   border: none;
@@ -59,6 +184,7 @@
 .summaries-container {
   width: 90%;
   max-width: 800px;
+
 }
 
 .summaries-list {
@@ -66,6 +192,11 @@
   flex-direction: column;
   gap: 20px;
 }
+
+.summarieshead{
+    text-align: center;
+}
+
 
 .summary-card {
   background: rgba(255, 255, 255, 0.08);
@@ -78,8 +209,14 @@
   color: #55ffe5;
   margin-bottom: 10px;
 }
+
+.clearbtn{
+padding-top: 15%;
+
+}
+
 /* ---------- NAVBAR STYLING ---------- */
-.navbar {
+/* .navbar {
   width: 100%;
   background: rgba(20, 20, 20, 0.95);
   display: flex;
@@ -134,4 +271,14 @@ body::before {
   background: url("imgs/bgimg.jpg") center/cover no-repeat;
   filter: brightness(1.3);
   z-index: -1;
-}
+} */
+ h2{
+    color: whitesmoke;
+ }
+ p{
+    color: whitesmoke;
+ }
+ #clearSummaries{
+    background-color: whitesmoke;
+    
+ }
