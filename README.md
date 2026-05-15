@@ -22,3 +22,6 @@ A minimalist book discovery web app inspired by BookTok — built with
 - Glassmorphism UI vibe
 
 ---
+Images
+
+![home page](https://github.com/bushinoni/BookTok/blob/main/imgs/1.png)
