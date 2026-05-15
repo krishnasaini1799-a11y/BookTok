@@ -25,3 +25,5 @@ A minimalist book discovery web app inspired by BookTok — built with
 Images
 
 ![home page](https://github.com/bushinoni/BookTok/blob/main/imgs/1.png)
+![Main page](https://github.com/bushinoni/BookTok/blob/main/imgs/3.png)
+![Main page 2](https://github.com/bushinoni/BookTok/blob/main/imgs/2.png)
